@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <h2>Javascript Arrays</h2>
+   <h2>Join and Pop</h2>
+   <p id="myjoin"></p>
+   <p id="mypop1"></p>
+   <p id="mypop2"></p>
+   <script>
+     var fruits = ["Kiwi","Avocado","Dragon Fruit","Blueberry"]
+     document.getElementById("myjoin").innerHTML = fruits.join("?");
+     document.getElementById("mypop1").innerHTML = fruits;
+     fruits.pop();
+      document.getElementById("mypop2").innerHTML = fruits;
+   </script> 
+</body>
+</html>
